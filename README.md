@@ -28,7 +28,7 @@ All content is in the repo and validated at build time. A typo in a field name o
 
 Schemas live in `src/content.config.ts`.
 
-**Claims come from the CV.** The intro and project write-ups must trace to `~/Desktop/cv/SeungwaAkpan_CV.html` or to the project's public repo. Change the CV and the site together.
+**Claims come from the CV.** The intro and project write-ups must trace to `~/Desktop/cv/SeungwaAkpan_CV.html`, to the longer two-page version beside it (`SeungwaAkpan_CV.backup-2026-12-26.html`), or to the project's public repo. Change the CV and the site together.
 
 **Copy check:** `pnpm build` ends with `scripts/check-copy.mjs`, which reads the built HTML and fails on em dashes, banned stock words, links to private repos, and CV claims missing their qualifier (the cold start without "on staging", Qwen3-4B without "behind a flag", the task audit without "directed coding agents"). Add a rule there when a new claim needs a qualifier.
 
